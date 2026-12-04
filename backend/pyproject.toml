@@ -1,0 +1,16 @@
+[project]
+name = "ai-customer-support-backend"
+version = "0.1.0"
+description = "FastAPI backend for the AI customer support platform"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.13",
+    "bcrypt<5",
+    "fastapi[standard]>=0.165.1",
+    "httpx>=0.29.0",
+    "passlib[bcrypt]>=1.7.4",
+    "psycopg[binary]>=3.2",
+    "pydantic-settings>=2.0",
+    "pyjwt>=2.10",
+    "sqlalchemy>=2.0",
+]
